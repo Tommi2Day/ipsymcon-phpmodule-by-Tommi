@@ -1,4 +1,4 @@
-# ipsymcon-phpmodule
+# ipsymcon-phpmodule (Archived)
 PHPModules for Symcon V7+
 
 This is a Library of PHP Modules for the home automation software "Symcon"
